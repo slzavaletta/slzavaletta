@@ -2,13 +2,13 @@
 
 <p align="center">
   <strong>AI-literate Project &amp; Delivery Leader</strong> · Buenos Aires 🇦🇷<br/>
-  I bring AI into how programs actually get run — delivery, reporting, automation.
+  I bring AI into how programs actually get run, delivery, reporting, automation.
 </p>
 
 ---
 
 #### 🤖 What I'm about
-I coordinate cross-functional teams, anticipate delivery risk, and turn technical complexity into executive clarity. AI as leverage on real delivery work — not as a buzzword.
+I coordinate cross-functional teams, anticipate delivery risk, and turn technical complexity into executive clarity. AI as leverage on real delivery work, not as a buzzword.
 
 #### 🛠️ Currently
 - 🎯 Working toward **Claude Certified Architect** — agentic architecture, MCP, evals
